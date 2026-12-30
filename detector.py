@@ -1,7 +1,7 @@
 ﻿"""
 detector.py — Vehicle detection using Ultralytics YOLOv8.
 
-This module is responsible ONLY for detection (no tracking).
+This module is responsible ONLY for detection (no tracking). 
 It filters COCO detections to the four vehicle classes we care about.
 """
 
