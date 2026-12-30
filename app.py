@@ -1,5 +1,5 @@
 ﻿"""
-app.py — AI Traffic Vision — Streamlit Dashboard.
+app.py — AI Traffic Vision — Streamlit Dashboards.
 
 Professional dark-themed dashboard for real-time traffic analysis.
 All metrics are derived from actual YOLO detection + ByteTrack output.
