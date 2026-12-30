@@ -6,7 +6,7 @@ It filters COCO detections to the four vehicle classes we care about.
 """
 
 import cv2
-import numpy as np
+import numpy as np 
 from ultralytics import YOLO
 
 from config import VEHICLE_CLASSES, DEFAULT_CONF_THRESHOLD, DEFAULT_IOU_THRESHOLD, MODEL_PATH
