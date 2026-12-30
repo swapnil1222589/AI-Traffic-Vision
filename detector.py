@@ -21,7 +21,7 @@ class VehicleDetector:
         model_path: str = MODEL_PATH,
         conf_threshold: float = DEFAULT_CONF_THRESHOLD,
         iou_threshold: float = DEFAULT_IOU_THRESHOLD,
-    ):
+    ): 
         """
         Parameters
         ----------
