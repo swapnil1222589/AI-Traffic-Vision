@@ -17,7 +17,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-# ---------------------------------------------------------------------------
+# ----------------------------------------------------------------------------
 # Page config (MUST be first Streamlit call)
 # ---------------------------------------------------------------------------
 st.set_page_config(
