@@ -35,7 +35,7 @@ Thumbs.db
 desktop.ini
 
 # IDE
-.vscode/
+.vscode/ 
 .idea/
 *.swp
 *.swo
