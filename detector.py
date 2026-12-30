@@ -11,7 +11,7 @@ from ultralytics import YOLO
 
 from config import VEHICLE_CLASSES, DEFAULT_CONF_THRESHOLD, DEFAULT_IOU_THRESHOLD, MODEL_PATH
 from utils.video_utils import draw_bounding_box
-
+ 
 
 class VehicleDetector:
     """Load a YOLO model and run per-frame vehicle detection."""
