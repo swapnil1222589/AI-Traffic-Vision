@@ -29,7 +29,7 @@ input/
 
 # Streamlit cache
 
-# OS
+# OS 
 .DS_Store
 Thumbs.db
 desktop.ini
