@@ -13,7 +13,7 @@ build/
 
 .eggs/
  
-# Virtual environment
+# Virtual environments
 venv/
 env/
 .venv/
