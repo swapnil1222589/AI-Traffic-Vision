@@ -16,7 +16,7 @@ tags:
   - streamlit
   - opencv
   - deep-learning
-  - bytetrack
+  - bytetrack 
   - vehicle-detection
   - python
 ---
