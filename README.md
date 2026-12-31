@@ -38,7 +38,7 @@ Upload a traffic video → detect vehicles → track them → count crossings �
 | **Traffic density** | Normalised score 0-100, classified LOW / MEDIUM / HIGH |
 | **Congestion score** | Weighted score 0-100, classified LOW / MODERATE / HIGH / SEVERE |
 | **Annotated video** | Bounding boxes, labels, confidence, IDs, HUD overlay |
-| **CSV export** | Per-frame statistics for downstream analysis |
+| **CSV export** | Per-frame statistics for downstream analysis | 
 | **Plotly charts** | Vehicle count, density, congestion, class distribution |
 
 ## How to Use
