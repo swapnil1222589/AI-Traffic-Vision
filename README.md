@@ -2,7 +2,7 @@
 title: AI Traffic Vision
 emoji: 🚦
 colorFrom: blue
-colorTo: green
+colorTo: green 
 sdk: streamlit
 sdk_version: 1.35.0  
 app_file: app.py   
