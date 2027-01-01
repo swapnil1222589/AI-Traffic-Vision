@@ -43,7 +43,7 @@ from config import (
 from pipeline import VideoProcessor
 
 # ---------------------------------------------------------------------------
-# CSS — dark professional theme
+# CSS — dark professional theme 
 # ---------------------------------------------------------------------------
 st.markdown("""
 <style>
